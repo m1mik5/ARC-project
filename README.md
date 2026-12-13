@@ -61,6 +61,8 @@
 
 **Что делать после переустановки Windows или смены ПК?** Попроси [автора в Telegram](https://t.me/m1mik5) сбросить привязку. Не выкладывай ключ в Issues или на скриншотах.
 
+**Не получается войти?** Нажми «Проверить связь без ключа». Проверка не расходует активацию. Если связь есть, вставь ключ целиком. При отказе сообщи автору только текст ошибки и восемь знаков кода сверки. Сам ключ оставь в секрете. Если антивирус сообщает об угрозе, останови запуск и проверь журнал защиты.
+
 **Зачем интернет?** Сервис проверяет ключ и случайный идентификатор установки при входе и каждые 30 секунд. При отзыве ключа или сбое проверки ARC завершает работу. Клиент не сохраняет ключ на диске. Настройки и идентификатор защищены Windows DPAPI.
 
 <details>
@@ -70,8 +72,8 @@
 
 | Файл | SHA-256 |
 | --- | --- |
-| ZIP | `D04A0D43D4EB35089C386DE7D10C82EC4097C5433E8CF88D19BAC3CD628C652E` |
-| EXE | `FC1CD505F14BEC3190BEEC0407DC611F9B1547BA8CE6438049F654C8A9027069` |
+| ZIP | `A7B38F145C24C90D2530D0F9F5E405AAF47170BFF68438990056773F7650745B` |
+| EXE | `FB42D9D14509DD32F69EAD7B657776882081C0CF36496E12988ADB8F12ABC9A9` |
 
 </details>
 
@@ -85,5 +87,7 @@
 [Download ZIP](https://github.com/m1mik5/ARC-project/raw/refs/heads/main/ARC-0.34-Alpha.zip) · [Request an access key](https://t.me/m1mik5?text=I%27d%20like%20an%20ARC%20access%20key)
 
 Extract the archive, run **ARC-0.34-Alpha.exe**, choose English and enter your key. Requires .NET Framework 4.8 and internet access. One key per installation. The app checks access every 30 seconds and closes if verification fails. Press **F8** to toggle the overlay. Use borderless mode if needed.
+
+Use **Test connection without a key** to check service access. If a key is rejected, share only the error and the eight-character checksum with the author. Never share your key.
 
 This alpha is unsigned. Check game and tournament rules before using overlays or automation. ARC has no anti-cheat certification.
