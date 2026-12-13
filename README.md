@@ -1,33 +1,35 @@
-<img src="./arc.svg" alt="ARC Crosshair Studio · Windows · 0.35 Alpha" width="100%">
+<img src="./arc.svg" alt="ARC Crosshair Studio · Windows · 0.36 Alpha" width="100%">
 
 <div align="center">
 
-**Настрой прицел для игры, нарисуй курсор для Windows и проверь реакцию перед матчем.**
+**Выбери GIF для прицела или нарисуй анимацию для каждого курсора Windows.**
 
-[![Скачать ARC для Windows](https://img.shields.io/badge/Скачать_ARC-0.35_Alpha_·_ZIP-ff546d?style=for-the-badge)](https://github.com/m1mik5/ARC-project/raw/refs/heads/main/ARC-0.35-Alpha.zip)
+[![Скачать ARC для Windows](https://img.shields.io/badge/Скачать_ARC-0.36_Alpha_·_ZIP-ff546d?style=for-the-badge)](https://github.com/m1mik5/ARC-project/raw/refs/heads/main/ARC-0.36-Alpha.zip)
 [![Запросить ключ](https://img.shields.io/badge/Telegram-Получить_ключ-2481cc?style=for-the-badge)](https://t.me/m1mik5?text=%D0%A5%D0%BE%D1%82%D0%B5%D0%BB%20%D0%B1%D1%8B%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BA%D0%BB%D1%8E%D1%87%20%D0%BA%20ARC)
 
 [Установка](#start) · [Что внутри](#features) · [Вопросы](#faq) · [English](#english)
 
 </div>
 
-**ARC** — приложение для Windows, которое выводит прицел поверх окна игры. Выбери один из 56 вариантов, настрой форму и цвет или загрузи свой прозрачный PNG. Переключай оверлей клавишей **F8**.
+**ARC** — приложение для Windows, которое выводит прицел поверх окна игры. Выбери один из 56 вариантов, настрой форму и цвет или загрузи свой PNG или GIF. Переключай оверлей клавишей **F8**.
 
-> **Версия 0.35 работает офлайн.** Для входа нужен новый ключ 0.35. Ключи версии 0.34 работают только в [прежней сборке](https://github.com/m1mik5/ARC-project/raw/main/ARC-0.34-Alpha.zip).
+> **Офлайн-вход.** Ключи ARC 0.35 подходят и для 0.36. Если у тебя ключ от 0.34, запроси у автора офлайн-ключ.
 
-## Новое в 0.35 · Студия курсора
+## Новое в 0.36 · GIF-прицелы и анимация курсоров
 
-Рисуй на сетке 32 × 32 или импортируй PNG. Задай точку клика и добавь до 32 кадров. Для быстрой анимации выбери **Авто · пульс**. Курсор можно экспортировать в CUR или ANI.
+**Прицелы → + PNG / GIF** открывает выбор файла. Можно также перетащить картинку в окно. Сохрани пресет под своим именем, чтобы использовать его без исходного файла. Лимит 4 МБ. Для GIF — до 240 кадров, 2048 пикселей по стороне и 64 мегапикселей суммарно.
 
 ![Редактор курсора](./cursor.png)
 
-**Применить** меняет все 17 стандартных указателей Windows для текущего пользователя. Изменения сохраняются после закрытия ARC. Для отмены нажми **Вернуть прежнюю схему**. Отдельные игры могут использовать собственные указатели.
+**Курсоры Windows.** Выбери одну из 17 ролей или всю схему. Для «Ожидания» и «Работы в фоне» есть отдельные вращающиеся шаблоны. Рисуй на сетке 32 × 32, добавляй до 32 кадров или нажми «Вращение» и отредактируй результат. Применённые указатели сохраняются после выхода. Для отмены нажми **Вернуть прежнюю схему**.
+
+**Действия мыши.** Настрой эффекты для левой, правой, средней и двух боковых кнопок, движения, перетаскивания и отпускания левой кнопки. Нажми **Включить эффект** и закрой редактор. Эффекты рисуются поверх курсора, пока работает ARC.
 
 <a id="start"></a>
 ## Первый запуск
 
-1. [Скачай ZIP с GitHub](https://github.com/m1mik5/ARC-project/raw/refs/heads/main/ARC-0.35-Alpha.zip) и выбери **Извлечь всё**.
-2. Запусти **ARC-0.35-Alpha.exe**. Установка не требуется. Нужна Windows с .NET Framework 4.8.
+1. [Скачай ZIP с GitHub](https://github.com/m1mik5/ARC-project/raw/refs/heads/main/ARC-0.36-Alpha.zip) и выбери **Извлечь всё**.
+2. Запусти **ARC-0.36-Alpha.exe**. Установка не требуется. Нужна Windows с .NET Framework 4.8.
 3. Выбери язык. Если ключа ещё нет, [открой чат с @m1mik5](https://t.me/m1mik5?text=%D0%A5%D0%BE%D1%82%D0%B5%D0%BB%20%D0%B1%D1%8B%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BA%D0%BB%D1%8E%D1%87%20%D0%BA%20ARC) и отправь готовый запрос.
 4. Вставь ключ, нажми **Войти в ARC** и выбери монитор. Открой **Полигон**, чтобы проверить прицел до запуска игры.
 
@@ -44,15 +46,15 @@
 
 | Раздел | Возможности |
 | --- | --- |
-| **Курсор** | Рисование, импорт PNG, покадровая анимация и восстановление схемы Windows. |
-| **Прицелы** | Линии, точка, круг, обводка, прозрачность, смещение и импорт PNG. Есть подборки сообщества и адаптации прицелов про-игроков. |
+| **Курсор** | Редактор кадров, автоматическое вращение и пульсация, импорт PNG, экспорт CUR и ANI. |
+| **Прицелы** | Линии, точка, круг, обводка, прозрачность, смещение и импорт PNG и GIF. Есть подборки сообщества и адаптации прицелов про-игроков. |
 | **Полигон** | Четыре однотонных фона. Стрелки меняют цвет, пробел скрывает подсказки, Esc возвращает в студию. |
 | **Сенса** | Сравнение трёх скоростей указателя Windows и пересчёт игровой чувствительности при смене DPI. В играх с Raw Input чувствительность настраивается отдельно. |
 | **Разминка** | 30 секунд на точность, пять попыток на реакцию, медиана времени отклика и личные рекорды. |
 | **Макросы и автокликер** | 35 шаблонов, включая Dota 2, свои сочетания клавиш и лимит кликов. В настройках можно заблокировать оба инструмента. |
 | **Оформление** | Шесть тем с анимированными фонами и пиксельными спутниками. Русский, английский, испанский и украинский интерфейс. |
 
-![Студия прицела в 0.35](./studio.png)
+![Студия прицела в 0.36](./studio.png)
 
 **Коллекции прицелов** · STALCRAFT / STALZONE · CS2 · Valorant · Escape from Tarkov · Overwatch · Apex Legends · Fortnite · THE FINALS
 
@@ -76,7 +78,7 @@
 
 **Нужен ли интернет для входа?** Нет. Ключ проверяется на компьютере при каждом запуске. Не публикуй его в Issues и на скриншотах.
 
-**Как перейти с 0.34?** Закрой предыдущую версию и распакуй новую в отдельную папку. При первом запуске ARC копирует настройки в отдельный профиль. Запроси офлайн-ключ у автора.
+**Как обновиться?** Закрой предыдущую версию и распакуй 0.36 в отдельную папку. При первом запуске ARC копирует настройки в отдельный профиль. [Скачать предыдущую версию 0.35](https://github.com/m1mik5/ARC-project/raw/refs/heads/main/ARC-0.35-Alpha.zip).
 
 <details>
 <summary><b>Проверка загрузки · SHA-256</b></summary>
@@ -85,8 +87,8 @@
 
 | Файл | SHA-256 |
 | --- | --- |
-| ZIP | `F3F674F5B474F1497DB5B2DD77BE2C3DAB864FAE73E3CABD6A64A1E303D0922F` |
-| EXE | `79072BCE42D58A691544358CD9EDE92457EA7AAD6377B00706C146148C21AE31` |
+| ZIP | `8613B8C1456A2914F26FE420E82DC4C5F1B7470D9F5EC8E199F705D7B41A8FBA` |
+| EXE | `E0041DB09C97EF394BC8CCAED4063985E12736D69B7CE681E790D224ECD050FE` |
 
 </details>
 
@@ -95,11 +97,11 @@
 <a id="english"></a>
 ## English
 
-**ARC 0.35 Alpha** is a Windows crosshair overlay with 56 presets, PNG import, A/B comparison, aim warm-up and reaction tests.
+**ARC 0.36 Alpha** is a Windows crosshair overlay with 56 presets, animated GIF and PNG import, A/B comparison, aim warm-up and reaction tests.
 
-[Download ZIP](https://github.com/m1mik5/ARC-project/raw/refs/heads/main/ARC-0.35-Alpha.zip) · [Request an access key](https://t.me/m1mik5?text=I%27d%20like%20an%20ARC%20access%20key)
+[Download ZIP](https://github.com/m1mik5/ARC-project/raw/refs/heads/main/ARC-0.36-Alpha.zip) · [Request an access key](https://t.me/m1mik5?text=I%27d%20like%20an%20ARC%20access%20key)
 
-Extract the archive, run **ARC-0.35-Alpha.exe** and enter a new 0.35 offline key. Requires .NET Framework 4.8. The Cursor editor supports PNG import, animation, CUR/ANI export and rollback of all 17 standard Windows pointers.
+Extract the archive, run **ARC-0.36-Alpha.exe** and enter your offline key. Existing 0.35 keys still work. Requires .NET Framework 4.8. Animate each of the 17 Windows pointers separately or export CUR and ANI files. Eight mouse action effects run while ARC is open.
 
 This alpha is unsigned. Check game and tournament rules before using overlays or automation. ARC has no anti-cheat certification.
 
